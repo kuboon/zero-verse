@@ -18,7 +18,10 @@ function Play() {
     <html lang="ja">
       <head>
         <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+          name="viewport"
+          content="width=device-width, initial-scale=1, interactive-widget=resizes-content"
+        />
         <title>zeroverse play</title>
         <link rel="icon" href={routes.static.href({ path: "favicon.svg" })} />
         <link
